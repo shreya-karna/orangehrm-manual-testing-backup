@@ -16,7 +16,7 @@ The objective was to validate key application modules using functional test case
 ## 📊 Testing Summary
 
 | Metric | Result |
-|--------|--------|
+|---|---:|
 | Total Test Cases | 20 |
 | Executed | 20 |
 | Passed | 19 |
