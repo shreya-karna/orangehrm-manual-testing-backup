@@ -64,7 +64,7 @@ Testing was performed manually using:
 
 ## 📁 Project Structure
 
-
+```text
 orangehrm-manual-testing/
 │
 ├── README.md
